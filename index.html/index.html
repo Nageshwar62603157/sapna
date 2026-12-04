@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Sapna ❤️</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
+body{background:#ffdde1;text-align:center;overflow-x:hidden}
+section{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:20px}
+h1{font-size:42px;color:#d81b60}
+h2{font-size:28px;color:#d81b60;margin-bottom:15px}
+p{font-size:18px;line-height:1.6;color:#444;max-width:500px}
+.btn{background:#e91e63;color:white;border:none;padding:15px 30px;border-radius:30px;font-size:18px;margin-top:20px;cursor:pointer;box-shadow:0 5px 15px rgba(0,0,0,.2)}
+.card{background:white;padding:25px;border-radius:20px;box-shadow:0 10px 30px rgba(0,0,0,.15);max-width:520px;width:95%}
+img{width:100%;border-radius:15px;margin:12px 0;box-shadow:0 5px 15px rgba(0,0,0,.2)}
+.heart{font-size:70px;animation:beat 1s infinite}
+@keyframes beat{0%,100%{transform:scale(1)}50%{transform:scale(1.2)}}
+.hidden{display:none}
+input{padding:12px;width:85%;border-radius:20px;border:2px solid #ff8fab;margin-top:15px;text-align:center;font-size:16px}
+</style>
+</head>
+<body>
+
+<section id="s1">
+<div class="heart">❤️</div>
+<h1>Hi Sapna!</h1>
+<p>Mere paas tumhare liye ek chhota sa surprise hai.</p>
+<button class="btn" onclick="show('s2')">Surprise Kholo 💌</button>
+</section>
+
+<section id="s2" class="hidden">
+<div class="card">
+<h2>Mera Pehla Sawal</h2>
+<p>Kya tum meri baat dhyan se sunogi?</p>
+<button class="btn" onclick="show('s3')">Haan, Sunungi 🥰</button>
+</div>
+</section>
+
+<section id="s3" class="hidden">
+<div class="card">
+<h2>Ek Secret Hai...</h2>
+<p>Jab se tum meri zindagi me aayi ho,<br>har din pehle se zyada khubsurat lagne laga hai.<br><br>Tumhari smile meri sabse badi khushi hai.</p>
+<button class="btn" onclick="show('s4')">Aage Dekho ➡️</button>
+</div>
+</section>
+
+<section id="s4" class="hidden">
+<div class="card">
+<h2>Hamari Yaadein 📸</h2>
+<p>Ye photos meri favourite hai...</p>
+<img src="photo1.jpg">
+<img src="photo2.jpg">
+<img src="photo3.jpg">
+<img src="photo4.jpg">
+<img src="photo5.jpg">
+<img src="photo6.jpg">
+<img src="photo7.jpg">
+<img src="photo8.jpg">
+<img src="photo9.jpg">
+<button class="btn" onclick="show('s5')">Aakhri Baat ❤️</button>
+</div>
+</section>
+
+<section id="s5" class="hidden">
+<div class="card">
+<div class="heart">💍</div>
+<h2>Sapna, I Love You</h2>
+<p>Kya tum hamesha ke liye meri banogi?<br><br>Mera haath thaam logi?</p>
+<button class="btn" onclick="alert('Yayyy! I Love You Sapna ❤️ Ab tum hamesha meri ho!')">YES! I Love You Too ❤️</button>
+<br><br>
+<p style="font-size:14px">- Tumhara Nageshwar</p>
+</div>
+</section>
+
+<script>
+function show(id){
+document.querySelectorAll('section').forEach(s=>s.classList.add('hidden'));
+document.getElementById(id).classList.remove('hidden');
+window.scrollTo(0,0);
+}
+</script>
+</body>
+</html>
